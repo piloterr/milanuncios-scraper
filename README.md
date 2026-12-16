@@ -14,7 +14,7 @@ Use it for listing monitoring, price benchmarks, stock sourcing or market analyt
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [Milanuncios Search API](#milanuncios-search-api) | `/v2/milanuncios/search` | 2 | List Milanuncios classifieds for a keyword or a search URL, with price, location, and the published date. |
+| [Milanuncios Search API](#milanuncios-search-api) | `/v2/milanuncios/search` | 200 | List Milanuncios classifieds for a keyword or a search URL, with price, location, and the published date. |
 
 ## Table of contents
 
@@ -46,7 +46,7 @@ pip install requests        # Python
 
 List Milanuncios classifieds for a keyword or a search URL, with price, location, and the published date.
 
-`GET | POST https://api.piloterr.com/v2/milanuncios/search` · **2 credits per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/milanuncios/search` · **200 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -226,7 +226,7 @@ No. Piloterr handles rendering, proxy rotation and retries on its side. You only
 
 ### How much does a request cost?
 
-Credits per call: `/v2/milanuncios/search` **2**. See the [Piloterr website](https://www.piloterr.com) for plans.
+Credits per call: `/v2/milanuncios/search` **200**. See the [Piloterr website](https://www.piloterr.com) for plans.
 
 ### What data does the Milanuncios API return?
 
